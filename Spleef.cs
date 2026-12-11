@@ -1,6 +1,7 @@
 using System;
 using MCGalaxy;
 using MCGalaxy.Commands;
+using MCGalaxy.Games;
 
 namespace Spleef {
   public sealed class DiceGame : Plugin {
