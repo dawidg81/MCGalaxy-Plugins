@@ -26,7 +26,6 @@ Players are on an arena, breaking blocks under each other to make opponents fall
   * `/Spleef join` - joins a running Spleef game.
   * `/Spleef leave` - quits a Spleef game.
   * `/Spleef status` (alias: `info`) - show parameters of current Spleef game.
-
   * `/Spleef start` - start a new Spleef game.
   * `/Spleef end` - mark a running round as ended gracefully.
   * `/Spleef stop` - force stop a running Spleef game.
