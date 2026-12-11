@@ -1,4 +1,5 @@
 using System;
+using System.Threading;
 using MCGalaxy;
 using MCGalaxy.Commands;
 using MCGalaxy.Games;
@@ -27,7 +28,8 @@ namespace Spleef {
       get { return "&aSpleef &Sis running! Type &T/Spl join &Sto join"; }
     }
 
-
+    public static SpleefGame Instance = new SpleefGame();
+    public SpleefGame() { Picker = new SimpleLevelPicker(); }
   }
 
   public class CmdSpleef : Command {
