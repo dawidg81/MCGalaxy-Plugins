@@ -8,8 +8,6 @@ To apply a plugin on your MCGalaxy server, run these commands in the server cons
 * `/plugin compile [plugin file name without .cs]` - turns the C# source file (`.cs`) into a `.dll` binary file.
 * `/plugin load [binary dll file name without .dll]` - compiles the binary plugin into the server.
 
-The plugins are sorted into Categories.
-
 ## Games
 
 ### Spleef
@@ -25,4 +23,6 @@ Players are on an arena, breaking blocks under each other to make opponents fall
 #### Commands
 
 * `/Spleef` (alias: `/spl`)
-  * `/Spleef join` - makes You join a running Spleef game.
+  * `/Spleef join` - joins a running Spleef game.
+  * `/Spleef leave` - quits a Spleef game.
+  * `/Spleef status` (alias: `info`) - show parameters of current Spleef game.
