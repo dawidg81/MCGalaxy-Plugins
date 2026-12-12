@@ -23,7 +23,7 @@ namespace Spleef {
     public VolatileArray<Player> Players = new VolatileArray<Player>();
     public VolatileArray<Player> Remaining = new VolatileArray<Player>();
 
-    public override string GameName { get {return "Countdown";} }
+    public override string GameName { get {return "Spleef";} }
     protected override string WelcomeMessage {
       get { return "&aSpleef &Sis running! Type &T/Spl join &Sto join"; }
     }
@@ -44,7 +44,7 @@ namespace Spleef {
 
     public override void Use(Player p, string message, CommandData data) {
       if (message.CaselessEq("join")) {
-        // HandleJoin(p, SpleefGame.instance)
+        HandleJoin(p, SpleefGame.instance)
       }
     }
 
