@@ -12,6 +12,7 @@ namespace Spleef {
 
     public override void Load(bool startup) {
       Command.Register(new CmdSpleef());
+      SpleefGame game = 
     }
 
     public override void Unload(bool shutdown) {
