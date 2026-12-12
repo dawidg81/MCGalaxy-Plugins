@@ -15,7 +15,7 @@ namespace Spleef {
     }
 
     public override void Unload(bool shutdown) {
-      Command.Unregister(Command.Find("spleef"));
+      Command.Unregister(Command.Find("Spleef"));
     }
   }
 
@@ -42,6 +42,7 @@ namespace Spleef {
       get { return new[] {new CommandPerm(LevelPermission.Operator, "can manage Spleef")}; }
     }
 
+
     public override void Use(Player p, string message, CommandData data) {
       if (message.CaselessEq("join")) {
         HandleJoin(p, SpleefGame.instance)
@@ -50,8 +51,7 @@ namespace Spleef {
 
     public override void Help(Player p) {
       p.Message("%T/Spl start %H- starts Spleef");
+      p.Message("%T/Spl join %H- join a running Spleef game");
     }
   }
 }
-
-
