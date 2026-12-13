@@ -12,11 +12,14 @@ namespace Spleef {
 
     public override void Load(bool startup) {
       Command.Register(new CmdSpleef());
-      SpleefGame game = 
+      SpleefGame game = SpleefGame.Instance;
+      game.AutoStart();
     }
 
     public override void Unload(bool shutdown) {
       Command.Unregister(Command.Find("Spleef"));
+      SpleefGame game = SpleefGame.Instance;
+      if (game.Running) game.End();
     }
   }
 
@@ -31,6 +34,8 @@ namespace Spleef {
 
     public static SpleefGame Instance = new SpleefGame();
     public SpleefGame() { Picker = new SimpleLevelPicker(); }
+
+    protected override List<Player> GetPlayers() { return Map.getPlayers(); }
   }
 
   public class CmdSpleef : Command {
